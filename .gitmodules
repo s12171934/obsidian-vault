@@ -46,3 +46,15 @@
 [submodule "20_Agents/skills/mobile-record"]
 	path = 20_Agents/skills/mobile-record
 	url = https://github.com/s12171934/mobile-record.git
+[submodule "20_Agents/skills/brzo-qa-core"]
+	path = 20_Agents/skills/brzo-qa-core
+	url = https://github.com/s12171934/brzo-qa-core.git
+[submodule "20_Agents/skills/brzo-qa-setup"]
+	path = 20_Agents/skills/brzo-qa-setup
+	url = https://github.com/s12171934/brzo-qa-setup.git
+[submodule "20_Agents/skills/brzo-qa-watch"]
+	path = 20_Agents/skills/brzo-qa-watch
+	url = https://github.com/s12171934/brzo-qa-watch.git
+[submodule "20_Agents/skills/brzo-qa-ticket"]
+	path = 20_Agents/skills/brzo-qa-ticket
+	url = https://github.com/s12171934/brzo-qa-ticket.git
